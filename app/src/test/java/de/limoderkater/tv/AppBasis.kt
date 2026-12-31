@@ -56,6 +56,9 @@ abstract class AppBasis {
     protected lateinit var vm: SettingsViewModel
 
     @Before fun start() {
+        // Robolectric lädt seine nativen Puffer-Klassen beim ersten Gebrauch. Geschieht das erst beim Start des
+        // Players, bricht die JVM unter Linux ab (JniConstants: Class not found). Deshalb hier einmal vorab.
+        android.graphics.Bitmap.createBitmap(1, 1, android.graphics.Bitmap.Config.ARGB_8888).copyPixelsToBuffer(java.nio.ByteBuffer.allocate(4))
         // Fernseher haben keinen Touchscreen: Nur ohne Touch-Modus zeigt Android den Fokus.
         InstrumentationRegistry.getInstrumentation().setInTouchMode(false)
         scenario = ActivityScenario.launch(MainActivity::class.java)
