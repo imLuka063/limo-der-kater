@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Limo der Kater</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Start</string>
+    <string name="nav_live">Live-TV</string>
+    <string name="nav_guide">TV-Guide</string>
+    <string name="nav_filme">Filme</string>
+    <string name="nav_serien">Serien</string>
+    <string name="nav_favoriten">Favoriten</string>
+    <string name="nav_aufnahmen">Aufnahmen</string>
+    <string name="titel_aufnahmen">Aufnahmen &amp; Replay</string>
+    <string name="nav_suche">Suche</string>
+    <string name="nav_multi">Multi-Screen</string>
+    <string name="nav_einstellungen">Einstellungen</string>
+
+    <!-- Allgemein -->
+    <string name="abbrechen">Abbrechen</string>
+    <string name="abspielen">Abspielen</string>
+    <string name="aktivieren">Aktivieren</string>
+    <string name="deaktivieren">Deaktivieren</string>
+    <string name="alle">Alle</string>
+    <string name="aus">Aus</string>
+    <string name="ausblenden">Ausblenden</string>
+    <string name="einblenden">Einblenden</string>
+    <string name="ausgeblendet">Ausgeblendet</string>
+    <string name="ausgewaehlt">Ausgewählt</string>
+    <string name="bearbeiten">Bearbeiten</string>
+    <string name="details">Details</string>
+    <string name="entfernen">Entfernen</string>
+    <string name="entsperren">Entsperren</string>
+    <string name="fertig">Fertig</string>
+    <string name="fortsetzen">Fortsetzen</string>
+    <string name="gesperrt">Gesperrt</string>
+    <string name="gestern">Gestern</string>
+    <string name="heute">Heute</string>
+    <string name="morgen">Morgen</string>
+    <string name="jetzt">Jetzt</string>
+    <string name="kategorie">Kategorie</string>
+    <string name="keine">Keine</string>
+    <string name="loeschen">Löschen</string>
+    <string name="mehr">Mehr</string>
+    <string name="minuten">%1$d Min.</string>
+    <string name="sekunden">%1$d Sekunden</string>
+    <string name="millisekunden">%1$d ms</string>
+    <string name="nach_oben">Nach oben</string>
+    <string name="nach_unten">Nach unten</string>
+    <string name="nach_vorn">Nach vorn</string>
+    <string name="nach_hinten">Nach hinten</string>
+    <string name="zehn_nach_oben">10 Plätze nach oben</string>
+    <string name="nicht_gesetzt">Nicht gesetzt</string>
+    <string name="ohne_kategorie">Ohne Kategorie</string>
+    <string name="optional">Optional</string>
+    <string name="spaeter">Später</string>
+    <string name="uebernehmen">Übernehmen</string>
+    <string name="umbenennen">Umbenennen</string>
+    <string name="umbenennen_hinweis">Leer lassen für den ursprünglichen Namen</string>
+    <string name="unbekannt">Unbekannt</string>
+    <string name="wird_gemessen">Messung läuft …</string>
+    <string name="wird_geprueft">Wird geprüft …</string>
+    <string name="zurueck">Zurück</string>
+
+    <!-- Startseite -->
+    <string name="home_leer_titel">Noch keine Quelle eingerichtet</string>
+    <string name="home_leer_text">Füge deine eigene Playlist oder deinen Anbieterzugang hinzu. Danach erscheinen hier deine Sender, Filme und Serien.</string>
+    <string name="home_laedt_titel">Deine Quelle wird geladen</string>
+    <string name="home_laedt_text">Bei großen Playlists kann das ein paar Minuten dauern. Du kannst die App währenddessen benutzen.</string>
+    <string name="reihe_weiter">Weiterschauen</string>
+    <string name="reihe_zuletzt">Zuletzt gesehene Sender</string>
+    <string name="reihe_favoriten">Deine Favoriten</string>
+    <string name="reihe_filme">Filme für dich</string>
+    <string name="reihe_serien">Serien für dich</string>
+    <string name="aus_reihe_entfernen">Aus dieser Reihe entfernen</string>
+    <string name="status_aktualisiert">Wird aktualisiert …</string>
+    <string name="status_epg">Guide-Update um %1$s</string>
+    <string name="status_keine_quelle">Keine Quelle aktiv</string>
+    <string name="status_quellen">%1$s und %2$d weitere</string>
+
+    <!-- Live-TV und Guide -->
+    <string name="alle_sender">Alle Sender</string>
+    <string name="sender">Sender</string>
+    <string name="sendungen">Sendungen</string>
+    <string name="zuletzt">Zuletzt gesehen</string>
+    <string name="letzter_sender">Letzter Sender</string>
+    <string name="sender_ausblenden">Sender ausblenden</string>
+    <string name="sender_ausblenden_text">Wieder einblenden: Einstellungen, Kategorien &amp; Sender</string>
+    <string name="sender_einschalten">Sender einschalten</string>
+    <string name="sender_verwalten">Sender verwalten</string>
+    <string name="sender_waehlen">Sender wählen</string>
+    <string name="sender_wechseln">Sender wechseln</string>
+    <string name="sender_geladen">Alles geladen. Viel Spaß beim Schauen.</string>
+    <string name="sender_werden_geladen">Sender werden geladen …</string>
+    <string name="keine_sender_titel">Keine Sender</string>
+    <string name="keine_sender_text">In dieser Kategorie gibt es keine sichtbaren Sender.</string>
+    <string name="danach">Danach, %1$s Uhr: %2$s</string>
+    <string name="laeuft_gerade">Läuft gerade</string>
+    <string name="live_ansehen">Live ansehen</string>
+    <string name="jetzt_ansehen">Jetzt ansehen</string>
+    <string name="von_anfang">Von Anfang an</string>
+    <string name="noch_minuten">noch %1$d Min.</string>
+    <string name="keine_beschreibung">Zu dieser Sendung gibt es keine Beschreibung.</string>
+    <string name="keine_epg_daten">Keine Programmdaten</string>
+    <string name="tag_waehlen">Tag wählen</string>
+    <string name="erinnern">Erinnern</string>
+    <string name="erinnerungen">Erinnerungen</string>
+    <string name="erinnerung_loeschen">Erinnerung löschen</string>
+    <string name="erinnerung_gesetzt">Erinnerung gesetzt: %1$s</string>
+    <string name="erinnerung_entfernt">Erinnerung gelöscht: %1$s</string>
+    <string name="erinnerung_text">Beginnt gleich auf %1$s</string>
+    <string name="erinnerung_dialog">%1$s, Beginn um %2$s Uhr</string>
+    <string name="replay">Replay</string>
+    <string name="replay_ansehen">Replay ansehen</string>
+    <string name="replay_verfuegbar">Replay verfügbar</string>
+    <string name="catchup_hinweis">Verpasst? Wähle einen Sender und schau vergangene Sendungen nach.</string>
+
+    <!-- Favoriten -->
+    <string name="favorit">Favorit</string>
+    <string name="favorit_hinzufuegen">Zu Favoriten hinzufügen</string>
+    <string name="favorit_entfernen">Aus Favoriten entfernen</string>
+    <string name="favorit_neu">%1$s ist jetzt ein Favorit</string>
+    <string name="favorit_weg">%1$s ist kein Favorit mehr</string>
+    <string name="keine_favoriten_titel">Noch keine Favoriten</string>
+    <string name="keine_favoriten_text">Halte OK auf einem Sender gedrückt und wähle „Zu Favoriten hinzufügen“.</string>
+    <string name="merken">Merken</string>
+    <string name="gemerkt">Gemerkt</string>
+
+    <!-- Filme und Serien -->
+    <string name="sortierung">Sortierung</string>
+    <string name="sort_standard">Standard</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_neueste">Neueste zuerst</string>
+    <string name="sort_bewertung">Beste Bewertung</string>
+    <string name="keine_titel">Keine Titel</string>
+    <string name="keine_titel_text">In dieser Kategorie gibt es keine sichtbaren Titel.</string>
+    <string name="keine_titel_favoriten">Öffne einen Titel und wähle „Merken“, dann findest du ihn hier.</string>
+    <string name="keine_folgen">Für diese Staffel hat der Anbieter keine Folgen geliefert.</string>
+    <string name="besetzung">Mit %1$s</string>
+    <string name="regie">Regie: %1$s</string>
+    <string name="bewertung">%1$s von 10</string>
+    <string name="trailer">Trailer</string>
+    <string name="von_vorn">Von vorn beginnen</string>
+    <string name="gesehen">Gesehen</string>
+    <string name="als_gesehen">Als gesehen markieren</string>
+    <string name="als_ungesehen">Als ungesehen markieren</string>
+    <string name="staffel">Staffel %1$d</string>
+    <string name="staffeln">%1$d Staffeln</string>
+    <string name="staffel_folge">S%1$d F%2$d</string>
+    <string name="episode_nummer">Folge %1$d</string>
+    <string name="folge_abspielen">S%1$d F%2$d abspielen</string>
+    <string name="folge_fortsetzen">S%1$d F%2$d fortsetzen</string>
+    <string name="naechste_folge">Nächste Folge</string>
+
+    <!-- Suche -->
+    <string name="suche_platzhalter">Sender, Sendung, Film oder Serie</string>
+    <string name="suche_titel">Was möchtest du sehen?</string>
+    <string name="suche_text">Die Suche findet Sender, Filme, Serien und Sendungen im Guide.</string>
+    <string name="suche_leer_titel">Nichts gefunden</string>
+    <string name="suche_leer_text">Zu „%1$s“ gibt es keinen Treffer. Versuche einen kürzeren Begriff.</string>
+    <string name="sprachsuche">Sprachsuche</string>
+    <string name="sprachsuche_frage">Was möchtest du sehen?</string>
+
+    <!-- Player -->
+    <string name="pause">Pause</string>
+    <string name="vorspulen">Vorspulen</string>
+    <string name="zurueckspulen">Zurückspulen</string>
+    <string name="tonspur">Tonspur</string>
+    <string name="untertitel">Untertitel</string>
+    <string name="spur_nummer">Spur %1$d</string>
+    <string name="tonversatz">Tonversatz</string>
+    <string name="tonversatz_text">Ton kommt zu früh: Wert erhöhen. Ton kommt zu spät: Wert verringern.</string>
+    <string name="bildformat">Bildformat</string>
+    <string name="format_original">Original</string>
+    <string name="format_fit">Einpassen</string>
+    <string name="format_stretch">Strecken</string>
+    <string name="format_zoom">Zoom</string>
+    <string name="format_breitbild">16:9 erzwingen</string>
+    <string name="tempo">Wiedergabetempo</string>
+    <string name="sleep_timer">Sleep-Timer</string>
+    <string name="timer_bis">Schaltet um %1$s Uhr ab</string>
+    <string name="bild_in_bild">Bild-in-Bild</string>
+    <string name="neu_laden">Stream neu laden</string>
+    <string name="extern_oeffnen">In anderem Player öffnen</string>
+    <string name="messwerte_an">Technische Werte anzeigen</string>
+    <string name="messwerte_aus">Technische Werte ausblenden</string>
+    <string name="wert_aufloesung">Auflösung</string>
+    <string name="wert_bildrate">Bildrate</string>
+    <string name="wert_bitrate">Bitrate</string>
+    <string name="wert_video">Videocodec</string>
+    <string name="wert_audio">Ton</string>
+    <string name="wert_decoder">Decoder</string>
+    <string name="wert_puffer">Puffer</string>
+    <string name="wert_verworfen">Verworfene Bilder</string>
+    <string name="fps">%1$s FPS</string>
+    <string name="mbit">%1$s Mbit/s</string>
+    <string name="intro_knopf">Knopf „Intro überspringen“</string>
+    <string name="intro_ueberspringen">Intro überspringen</string>
+    <string name="intro_start">Intro beginnt hier</string>
+    <string name="intro_ende">Intro endet hier</string>
+    <string name="intro_text">Einmal in einer Folge markieren, gilt danach für die ganze Serie</string>
+    <string name="verbindet_neu">Verbindung wird wiederhergestellt …</string>
+    <string name="sender_nicht_verfuegbar">Sender nicht verfügbar</string>
+    <string name="titel_nicht_verfuegbar">Titel nicht verfügbar</string>
+    <string name="fehler_hinweis_live">OK: noch einmal versuchen. Hoch oder runter: nächster Sender.</string>
+    <string name="fehler_hinweis_vod">OK: noch einmal versuchen. Zurück: Player schließen.</string>
+
+    <!-- Multi-Screen -->
+    <string name="anordnung">Anordnung</string>
+    <string name="layout_raster">Raster 2 × 2</string>
+    <string name="layout_1_2">Ein großes, zwei kleine Fenster</string>
+    <string name="layout_1_3">Ein großes, drei kleine Fenster</string>
+    <string name="nach_gross">Ins große Fenster</string>
+    <string name="fenster_schliessen">Fenster schließen</string>
+    <string name="ton_aktiv">Ton aktiv</string>
+
+    <!-- Aufnahmen -->
+    <string name="aufnehmen">Aufnehmen</string>
+    <string name="jetzt_aufnehmen">Jetzt aufnehmen</string>
+    <string name="aufnahme_von">Aufnahme von %1$s</string>
+    <string name="aufnahme_geplant">Aufnahme geplant: %1$s</string>
+    <string name="aufnahme_gestartet">Aufnahme gestartet: %1$s</string>
+    <string name="aufnahme_beendet">Aufnahme beendet</string>
+    <string name="aufnahme_laeuft">Aufnahme läuft</string>
+    <string name="aufnahme_stoppen">Aufnahme stoppen</string>
+    <string name="geplant">Geplant</string>
+    <string name="planung_loeschen">Planung löschen</string>
+    <string name="keine_aufnahmen_titel">Noch keine Aufnahmen</string>
+    <string name="keine_aufnahmen_text">Plane eine Aufnahme im TV-Guide oder starte sie direkt im Player.</string>
+    <string name="loeschen_frage">Aufnahme löschen?</string>
+    <string name="loeschen_text">„%1$s“ wird endgültig gelöscht.</string>
+    <string name="rec" translatable="false">REC</string>
+    <string name="speicher_frei">%1$s: %2$s von %3$s frei</string>
+    <string name="speicher_fehlt">%1$s ist nicht erreichbar</string>
+    <string name="ziel_intern">Interner Speicher</string>
+    <string name="ziel_usb">USB-Speicher</string>
+    <string name="ziel_smb">Netzwerkfreigabe (SMB)</string>
+    <string name="kanal_aufnahmen">Aufnahmen</string>
+    <string name="kanal_erinnerungen">Erinnerungen</string>
+
+    <!-- Profile und Kindersicherung -->
+    <string name="wer_schaut">Wer schaut?</string>
+    <string name="profile_hinweis">Jedes Profil hat eigene Favoriten und einen eigenen Verlauf.</string>
+    <string name="profil">Profil</string>
+    <string name="profil_standard">Zuhause</string>
+    <string name="profil_neu">Neues Profil</string>
+    <string name="profil_loeschen">Profil löschen?</string>
+    <string name="profil_loeschen_text">Favoriten und Verlauf von „%1$s“ gehen verloren.</string>
+    <string name="farbe_wechseln">Farbe wechseln</string>
+    <string name="kinderprofil">Kinderprofil</string>
+    <string name="kinderprofil_neu">Neues Kinderprofil</string>
+    <string name="kinderprofil_text">Zeigt nur Kategorien, die du freigibst</string>
+    <string name="kategorien_freigeben">Kategorien freigeben</string>
+    <string name="kategorien_freigeben_text">Alles andere bleibt in diesem Profil unsichtbar</string>
+    <string name="pin_eingeben">PIN eingeben</string>
+    <string name="pin_fuer">PIN für %1$s</string>
+    <string name="pin_falsch">Falsche PIN</string>
+    <string name="pin_festlegen">PIN festlegen</string>
+    <string name="pin_aendern">PIN ändern</string>
+    <string name="pin_neu">Neue PIN</string>
+    <string name="pin_wiederholen">PIN wiederholen</string>
+    <string name="pin_ungleich">Die Eingaben waren verschieden. Bitte neu beginnen.</string>
+    <string name="pin_text">Vier Ziffern für gesperrte Kategorien, Sender und Einstellungen</string>
+    <string name="pin_entfernen">PIN entfernen</string>
+    <string name="pin_entfernen_text">Gesperrte Kategorien und Sender sind danach ohne PIN erreichbar.</string>
+    <string name="mit_pin_sperren">Mit PIN sperren</string>
+    <string name="einstellungen_sperren">Einstellungen sperren</string>
+    <string name="einstellungen_sperren_text">Einstellungen öffnen nur noch mit PIN</string>
+    <string name="schutz_hinweis">Einzelne Kategorien und Sender sperrst du unter „Kategorien &amp; Sender“. Auch das Verlassen eines Kinderprofils braucht dann die PIN.</string>
+    <string name="verlauf_leeren">Verlauf leeren</string>
+    <string name="verlauf_leeren_text">Zuletzt gesehene Sender und alle Wiedergabepositionen des aktuellen Profils werden gelöscht.</string>
+    <string name="verlauf_geleert">Verlauf ist leer</string>
+
+    <!-- Einrichtung -->
+    <string name="setup_text">Verbinde deine eigene, legale Quelle. Am schnellsten geht es mit dem Smartphone.</string>
+    <string name="setup_text_weitere">Wähle, wie du die neue Quelle hinzufügen möchtest.</string>
+    <string name="setup_rechtlich">Limo der Kater ist ein reiner Player und enthält keine Sender. Nutze nur Quellen, für die du die Rechte oder ein Abo hast.</string>
+    <string name="weg_smartphone">Mit dem Smartphone</string>
+    <string name="weg_smartphone_text">QR-Code scannen und bequem am Handy tippen</string>
+    <string name="weg_xtream" translatable="false">Xtream Codes</string>
+    <string name="weg_xtream_text">Server, Benutzername und Passwort</string>
+    <string name="weg_m3u">M3U-Adresse</string>
+    <string name="weg_m3u_text">Link zu deiner Playlist</string>
+    <string name="weg_datei">M3U-Datei</string>
+    <string name="weg_datei_text">Playlist vom USB-Stick oder internen Speicher</string>
+    <string name="weg_stalker">Stalker- oder MAG-Portal</string>
+    <string name="weg_stalker_text">Portal-Adresse und MAC-Adresse</string>
+    <string name="weg_backup">Backup wiederherstellen</string>
+    <string name="weg_backup_text">Quellen, Favoriten und Einstellungen übernehmen</string>
+    <string name="feld_name">Name</string>
+    <string name="feld_name_hinweis">z. B. Wohnzimmer</string>
+    <string name="feld_server">Server</string>
+    <string name="feld_server_hinweis">http://server.beispiel:8080</string>
+    <string name="feld_benutzer">Benutzername</string>
+    <string name="feld_benutzer_hinweis">Von deinem Anbieter</string>
+    <string name="feld_passwort">Passwort</string>
+    <string name="feld_passwort_hinweis">Von deinem Anbieter</string>
+    <string name="feld_playlist">Playlist-Adresse</string>
+    <string name="feld_playlist_hinweis">https://beispiel.de/liste.m3u</string>
+    <string name="feld_portal">Portal-Adresse</string>
+    <string name="feld_portal_hinweis">http://portal.beispiel/c/</string>
+    <string name="feld_mac">MAC-Adresse</string>
+    <string name="feld_mac_hinweis">00:1A:79:00:00:00</string>
+    <string name="feld_epg">Guide-Adresse (XMLTV)</string>
+    <string name="feld_epg_hinweis">Optional, sonst vom Anbieter</string>
+    <string name="feld_agent">User-Agent</string>
+    <string name="feld_agent_hinweis">Optional</string>
+    <string name="pruefen_speichern">Prüfen und speichern</string>
+    <string name="zugang_wird_geprueft">Zugang wird geprüft …</string>
+    <string name="quelle_verbunden">%1$s ist verbunden</string>
+    <string name="quelle_standardname">Meine Quelle</string>
+    <string name="los_gehts">Los geht’s</string>
+    <string name="weitere_quelle">Weitere Quelle hinzufügen</string>
+    <string name="qr_code">QR-Code zur Einrichtungsseite</string>
+    <string name="smartphone_text">Scanne den Code mit dem Handy. Beide Geräte müssen im selben WLAN sein.</string>
+    <string name="lan_quelle_fertig">„%1$s“ ist verbunden. Die Inhalte werden jetzt auf dem Fernseher geladen.</string>
+    <string name="lan_backup_fertig">Backup ist wiederhergestellt.</string>
+    <string name="lan_kein_netz">Der Fernseher ist mit keinem Netzwerk verbunden.</string>
+    <string name="lan_ungueltig">Dieser Link ist abgelaufen. Bitte scanne den Code auf dem Fernseher neu.</string>
+    <string name="lan_zu_gross">Die Datei ist größer als 64 MB.</string>
+
+    <!-- Einstellungen: Bereiche -->
+    <string name="bereich_quellen">Quellen</string>
+    <string name="bereich_sender">Kategorien &amp; Sender</string>
+    <string name="bereich_wiedergabe">Wiedergabe</string>
+    <string name="bereich_aufnahme">Aufnahme</string>
+    <string name="bereich_profile">Profile</string>
+    <string name="bereich_schutz">Kindersicherung</string>
+    <string name="bereich_netzwerk">Netzwerk</string>
+    <string name="bereich_backup">Backup</string>
+    <string name="bereich_system">System &amp; Diagnose</string>
+
+    <!-- Quellen -->
+    <string name="quelle_hinzufuegen">Quelle hinzufügen</string>
+    <string name="quelle_hinzufuegen_text">Xtream Codes, M3U oder Stalker-Portal</string>
+    <string name="alle_aktualisieren">Alle Quellen aktualisieren</string>
+    <string name="jetzt_aktualisieren">Jetzt aktualisieren</string>
+    <string name="aktualisierung">Automatisch aktualisieren</string>
+    <string name="alle_stunden">Alle %1$d Stunden</string>
+    <string name="nur_manuell">Nur manuell</string>
+    <string name="epg_versatz">Zeitversatz im Guide</string>
+    <string name="quelle_loeschen">Quelle löschen?</string>
+    <string name="quelle_loeschen_text">„%1$s“ und alle zugehörigen Sender, Filme und Serien werden aus der App entfernt.</string>
+    <string name="zuletzt_aktualisiert">Stand %1$s</string>
+    <string name="laeuft_ab">Abo bis %1$s</string>
+
+    <!-- Kategorien und Sender -->
+    <string name="alle_ausblenden">Alle ausblenden</string>
+    <string name="alle_einblenden">Alle einblenden</string>
+    <string name="eigene_gruppe">Eigene Gruppe</string>
+    <string name="gruppe_neu">Neue Gruppe</string>
+    <string name="gruppe_neu_hinweis">z. B. Sport</string>
+    <string name="keine_gruppen_text">Lege eine mit „Neue Gruppe“ über der Kategorienliste an.</string>
+    <string name="gruppe_loeschen">Gruppe löschen</string>
+    <string name="keine_gruppen">Noch keine eigenen Gruppen</string>
+    <string name="zu_gruppe">In eigene Gruppe legen</string>
+
+    <!-- Wiedergabe -->
+    <string name="titel_player">Player</string>
+    <string name="titel_sprache">Sprache und Ton</string>
+    <string name="titel_serien">Serien</string>
+    <string name="puffer">Puffergröße</string>
+    <string name="puffer_klein">Klein: schnelles Umschalten</string>
+    <string name="puffer_mittel">Mittel: für die meisten Anschlüsse</string>
+    <string name="puffer_gross">Groß: bei schwankender Verbindung</string>
+    <string name="puffer_individuell">Individuell: %1$d Sekunden</string>
+    <string name="puffer_sekunden">Pufferlänge in Sekunden</string>
+    <string name="puffer_sekunden_hinweis">2 bis 120</string>
+    <string name="decoder">Decoder</string>
+    <string name="decoder_auto">Automatisch</string>
+    <string name="decoder_hw">Hardware</string>
+    <string name="decoder_sw">Software</string>
+    <string name="afr">Bildrate anpassen</string>
+    <string name="afr_text">Fernseher übernimmt 50, 60 oder 24 Hz vom Stream</string>
+    <string name="pip_text">Beim Verlassen läuft das Bild klein weiter, sofern das Gerät es kann</string>
+    <string name="live_format">Live-Format bei Xtream</string>
+    <string name="live_ts">MPEG-TS: schneller Start</string>
+    <string name="live_hls">HLS: robuster bei schwacher Leitung</string>
+    <string name="externer_player">Bevorzugter Player</string>
+    <string name="player_intern">Eingebauter Player</string>
+    <string name="player_vlc" translatable="false">VLC</string>
+    <string name="player_mx" translatable="false">MX Player</string>
+    <string name="player_system">Vom Gerät wählen lassen</string>
+    <string name="live_vorschau">Vorschau in der Senderliste</string>
+    <string name="live_vorschau_text">Ausschalten, wenn dein Anbieter nur einen Stream erlaubt</string>
+    <string name="audio_sprache">Bevorzugte Tonspur</string>
+    <string name="wie_sender">Wie vom Sender vorgegeben</string>
+    <string name="deutsch">Deutsch</string>
+    <string name="englisch">Englisch</string>
+    <string name="franzoesisch">Französisch</string>
+    <string name="tuerkisch">Türkisch</string>
+    <string name="spanisch">Spanisch</string>
+    <string name="italienisch">Italienisch</string>
+    <string name="autoplay">Nächste Folge automatisch starten</string>
+    <string name="autoplay_text">Mit kurzem Countdown am Ende einer Folge</string>
+
+    <!-- Guide -->
+    <string name="epg_intervall">Guide aktualisieren</string>
+    <string name="epg_aktualisieren">Guide jetzt aktualisieren</string>
+    <string name="epg_anzahl">%1$d Sendungen gespeichert</string>
+    <string name="epg_aktuell">Guide ist aktuell</string>
+    <string name="epg_hinweis">Zeitversatz und eigene Guide-Adresse stellst du je Quelle unter „Quellen“ ein.</string>
+    <string name="erinnerung_vorlauf">Vorlauf für Erinnerungen</string>
+    <string name="overlay">Über anderen Apps anzeigen</string>
+    <string name="overlay_text">Nötig, damit Erinnerungen und Autostart die App öffnen dürfen</string>
+
+    <!-- Aufnahme-Einstellungen -->
+    <string name="speicherziel">Speicherziel</string>
+    <string name="speicher_pruefen">Speicherziel prüfen</string>
+    <string name="speicher_ok">Bereit: %1$s von %2$s frei</string>
+    <string name="smb_server">Server</string>
+    <string name="smb_server_hinweis">z. B. 192.168.178.20</string>
+    <string name="smb_freigabe">Freigabe</string>
+    <string name="smb_freigabe_hinweis">z. B. Videos</string>
+    <string name="smb_ordner">Ordner</string>
+    <string name="smb_ordner_hinweis">Optional, z. B. Aufnahmen</string>
+    <string name="smb_gast">Leer für Gastzugang</string>
+    <string name="vorlauf">Früher beginnen</string>
+    <string name="nachlauf">Später enden</string>
+    <string name="aufnahme_hinweis">Für geplante Aufnahmen muss das Gerät eingeschaltet oder im Standby mit Netzwerk sein. Jede Aufnahme belegt eine Verbindung bei deinem Anbieter.</string>
+
+    <!-- Netzwerk -->
+    <string name="zeitlimit">Zeitlimit für Verbindungen</string>
+    <string name="agent_standard">Standard der App</string>
+    <string name="doh">DNS über HTTPS</string>
+    <string name="doh_aus">Aus: DNS des Netzwerks</string>
+    <string name="doh_eigener">Eigener Server</string>
+    <string name="doh_adresse">DNS-Adresse</string>
+    <string name="doh_adresse_hinweis">https://dns.beispiel/dns-query</string>
+    <string name="proxy">Proxy</string>
+    <string name="proxy_port">Port</string>
+
+    <!-- Backup -->
+    <string name="backup_erstellen">Backup erstellen</string>
+    <string name="backup_erstellen_text">Quellen, Profile, Favoriten und Einstellungen in einer verschlüsselten Datei</string>
+    <string name="backup_passwort">Backup-Passwort</string>
+    <string name="backup_passwort_hinweis">Mindestens 4 Zeichen. Ohne das Passwort lässt sich das Backup nicht öffnen.</string>
+    <string name="backup_gespeichert">Gespeichert: %1$s</string>
+    <string name="backup_ersetzt">Ersetzt alle jetzigen Quellen, Profile und Einstellungen</string>
+    <string name="auto_backup">Automatisches Backup</string>
+    <string name="auto_backup_text">Einmal am Tag im Hintergrund</string>
+    <string name="backup_handy">Backup über das Smartphone</string>
+    <string name="backup_handy_text">Datei am Handy sichern oder von dort einspielen</string>
+    <string name="keine_backups">Kein Backup gefunden</string>
+    <string name="keine_backups_text">Kopiere die Datei über das Smartphone auf den Fernseher.</string>
+
+    <!-- System und Diagnose -->
+    <string name="titel_diagnose">Diagnose</string>
+    <string name="titel_start">Start</string>
+    <string name="titel_update">Update</string>
+    <string name="speedtest">Internet-Speedtest</string>
+    <string name="speedtest_text">Lädt etwa 10 Sekunden lang Testdaten von Cloudflare</string>
+    <string name="speed_4k">reicht für 4K</string>
+    <string name="speed_hd">reicht für Full HD</string>
+    <string name="speed_sd">reicht für SD, bei HD knapp</string>
+    <string name="speed_zu_wenig">zu langsam für flüssiges Fernsehen</string>
+    <string name="stream_check">Stream-Check</string>
+    <string name="stream_check_text">Misst den zuletzt gesehenen Sender</string>
+    <string name="stream_check_ok">%1$s: Antwort nach %2$d ms, %3$s</string>
+    <string name="stream_check_kein_sender">Schau zuerst kurz einen Sender an.</string>
+    <string name="cache_leeren">Cache leeren</string>
+    <string name="log_exportieren">Fehlerprotokoll exportieren</string>
+    <string name="log_text">Zugangsdaten werden vorher unkenntlich gemacht</string>
+    <string name="log_gespeichert">Gespeichert: %1$s</string>
+    <string name="log_leeren">Fehlerprotokoll leeren</string>
+    <string name="log_geleert">Protokoll ist leer</string>
+    <string name="autostart">Mit dem Fernseher starten</string>
+    <string name="autostart_text">Öffnet die App nach dem Einschalten. Braucht die Freigabe „Über anderen Apps anzeigen“.</string>
+    <string name="letzter_sender_start">Beim Start letzten Sender öffnen</string>
+    <string name="version">Version %1$s</string>
+    <string name="update_suchen">Nach Update suchen</string>
+    <string name="update_beim_start">Beim Start nach Updates suchen</string>
+    <string name="update_repo">GitHub-Projekt für Updates</string>
+    <string name="update_repo_hinweis">benutzer/projekt</string>
+    <string name="update_aktuell">Du hast die neueste Version.</string>
+    <string name="update_verfuegbar">Version %1$s ist da</string>
+    <string name="update_text">Fehlerbehebungen und Verbesserungen</string>
+    <string name="update_ansehen">Zum Update</string>
+    <string name="update_laedt">Version %1$s wird geladen: %2$d %%</string>
+    <string name="update_installation">Bestätige die Installation im nächsten Fenster.</string>
+    <string name="update_freigabe">Erlaube „Unbekannte Apps installieren“ für Limo der Kater und starte das Update danach erneut.</string>
+
+    <!-- Fehler -->
+    <string name="fehler_unerwartet">Etwas ist schiefgegangen. Details stehen im Fehlerprotokoll.</string>
+    <string name="fehler_verbindung">Keine Verbindung zum Server.</string>
+    <string name="fehler_zeit">Der Server antwortet nicht rechtzeitig.</string>
+    <string name="fehler_zertifikat">Die sichere Verbindung ist fehlgeschlagen. Prüfe Datum und Uhrzeit des Geräts und die Adresse.</string>
+    <string name="fehler_server_unbekannt">Diese Server-Adresse gibt es nicht. Prüfe die Schreibweise und dein Internet.</string>
+    <string name="fehler_http">Der Server meldet Fehler %1$d.</string>
+    <string name="fehler_server">Der Server hat gerade ein Problem (Fehler %1$d). Versuche es später noch einmal.</string>
+    <string name="fehler_nicht_gefunden">Unter dieser Adresse wurde nichts gefunden.</string>
+    <string name="fehler_zugang_verweigert">Der Server verweigert den Zugang. Prüfe deine Zugangsdaten und dein Abo.</string>
+    <string name="fehler_adresse">Bitte gib eine gültige Adresse ein.</string>
+    <string name="fehler_anmeldung">Benutzername oder Passwort ist falsch.</string>
+    <string name="fehler_abo_abgelaufen">Dein Abo bei diesem Anbieter ist abgelaufen.</string>
+    <string name="fehler_konto_gesperrt">Dein Zugang ist beim Anbieter gesperrt.</string>
+    <string name="fehler_antwort_ungueltig">Die Antwort des Servers ist nicht lesbar.</string>
+    <string name="fehler_leere_antwort">Der Server hat eine leere Antwort geschickt.</string>
+    <string name="fehler_kein_xtream">Unter dieser Adresse antwortet kein Xtream-Server.</string>
+    <string name="fehler_keine_playlist">Das ist keine M3U-Playlist.</string>
+    <string name="fehler_playlist_leer">Die Playlist enthält keine Einträge.</string>
+    <string name="fehler_datei_fehlt">Die Playlist-Datei ist nicht mehr vorhanden.</string>
+    <string name="fehler_dateiauswahl">Dieses Gerät hat keine Dateiauswahl. Lade die Datei über das Smartphone hoch.</string>
+    <string name="fehler_mac">Die MAC-Adresse muss so aussehen: 00:1A:79:12:34:56</string>
+    <string name="fehler_portal">Unter dieser Adresse antwortet kein Stalker-Portal.</string>
+    <string name="fehler_portal_anmeldung">Das Portal lehnt diese MAC-Adresse ab.</string>
+    <string name="fehler_portal_leer">Das Portal liefert keine Sender für diese MAC-Adresse.</string>
+    <string name="fehler_quelle_fehlt">Die zugehörige Quelle gibt es nicht mehr.</string>
+    <string name="fehler_sender_fehlt">Diesen Sender gibt es nicht mehr.</string>
+    <string name="fehler_kein_replay">Für diese Sendung gibt es kein Replay.</string>
+    <string name="fehler_wiedergabe">Die Wiedergabe ist fehlgeschlagen.</string>
+    <string name="fehler_stream_abgelehnt">Der Anbieter lehnt den Stream ab. Vielleicht sind schon zu viele Geräte verbunden.</string>
+    <string name="fehler_stream_adresse">Der Anbieter hat keine gültige Stream-Adresse geliefert.</string>
+    <string name="fehler_stream_beendet">Der Stream wurde vom Server beendet.</string>
+    <string name="fehler_stream_format">Dieses Stream-Format wird nicht unterstützt.</string>
+    <string name="fehler_decoder">Dein Gerät kann dieses Video nicht dekodieren. Probiere in den Einstellungen einen anderen Decoder.</string>
+    <string name="fehler_ton">Die Tonausgabe ist fehlgeschlagen. Probiere eine andere Tonspur.</string>
+    <string name="fehler_extern">Dieser Player ist nicht installiert.</string>
+    <string name="fehler_trailer">Auf diesem Gerät gibt es keine App für den Trailer.</string>
+    <string name="fehler_pip">Bild-in-Bild geht auf diesem Gerät nicht.</string>
+    <string name="fehler_sprachsuche">Auf diesem Gerät gibt es keine Spracheingabe.</string>
+    <string name="fehler_overlay">Dieses Gerät bietet die Freigabe nicht an.</string>
+    <string name="fehler_aufnahme_schreiben">Die Aufnahme konnte nicht gespeichert werden.</string>
+    <string name="fehler_aufnahme_stream">Der Stream war nicht erreichbar.</string>
+    <string name="fehler_aufnahme_ton">Bild und Ton kommen hier getrennt, das lässt sich nicht aufnehmen. Stelle das Live-Format auf MPEG-TS.</string>
+    <string name="fehler_aufnahme_unterbrochen">Die Aufnahme wurde unterbrochen.</string>
+    <string name="fehler_aufnahme_verpasst">Verpasst, weil das Gerät ausgeschaltet war.</string>
+    <string name="fehler_speicher_voll">Der Speicher ist voll.</string>
+    <string name="fehler_kein_usb">Kein USB-Speicher gefunden.</string>
+    <string name="fehler_smb">Die Netzwerkfreigabe ist nicht erreichbar. Prüfe Server, Freigabe und Zugangsdaten.</string>
+    <string name="fehler_loeschen">Die Datei konnte nicht gelöscht werden.</string>
+    <string name="fehler_letztes_profil">Ein normales Profil muss immer übrig bleiben.</string>
+    <string name="fehler_backup_datei">Das ist kein Backup von Limo der Kater.</string>
+    <string name="fehler_backup_passwort">Falsches Passwort oder beschädigte Datei.</string>
+    <string name="fehler_backup_passwort_kurz">Das Passwort braucht mindestens 4 Zeichen.</string>
+    <string name="fehler_update_repo">Trage zuerst das GitHub-Projekt für Updates ein.</string>
+    <string name="fehler_update_apk">Das neueste Release enthält keine APK.</string>
+</resources>
